@@ -1,4 +1,8 @@
 # Unity Animations
+> Un ejemplo muy recurrente es el de mezclar las animaciones de caminar (Walking) y correr (Run) acordé a la velocidad del personaje. Ya que no deberiamos aplicar los mismos clips para ambas acciones debido a que cuando este corriendo (Run) movería las piernas ( y posiblemente otras partes ) de la misma manera que movería si estuviera caminando (Walking) o viseversa
+
+***
+
 
 ### Animator window
 ![animator window parameter section](https://docs.unity3d.com/uploads/Main/AnimationEditorParametersSection.png)

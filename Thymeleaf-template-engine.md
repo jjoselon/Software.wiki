@@ -40,4 +40,16 @@ model.addAttribute("empleos", empleos);
 <span th:unless="${alumno.genero == 'F'}"> MASCULINO </span>
 ```
 
+# URLs
+
+```html
+<!-- Relativas al contextPath directorio raiz (root) -->
+<!-- Recursos estáticos deben guardarse en el directorio src/main/resources/static -->
+<!-- Las Urls relativas al context path deben iniciar con "/" -->
+<!-- @see https://www.udemy.com/course/spring-framework-desarrollo-web-spring-mvc/learn/lecture/17181158#overview -->
+<link th:href="@{/css/estilos.css}" rel="stylesheet">
+<script th:src="@{/js/file.js}"></script>
+<img th:src="@{/images/foto.png}"></script>
+```
+
 

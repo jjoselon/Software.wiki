@@ -26,3 +26,18 @@ model.addAttribute("empleos", empleos);
 </ol>
 
 ```
+
+# Elvis operator (?:) (Operador ternario)
+
+```html
+<h1 th:text="${user.status == 1} ? 'ACTIVE' : 'INACTIVE'"></h1>
+```
+
+# Condicionals
+
+```html
+<span th:if="${alumno.genero == 'F'}"> FEMENINO </span>
+<span th:unless="${alumno.genero == 'F'}"> MASCULINO </span>
+```
+
+

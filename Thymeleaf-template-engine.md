@@ -52,4 +52,12 @@ model.addAttribute("empleos", empleos);
 <img th:src="@{/images/foto.png}"></script>
 ```
 
+# Variables inside expressions
+```html
+<!-- variable from model {model.var1} -->
+<img th:src="@{images/{var1}(var1=${model.var1})}"/>
+<!-- variable with static content -->
+<img th:src="@{images/{var1}(var1=${model.var1} + '.png')}"/>
+```
+
 

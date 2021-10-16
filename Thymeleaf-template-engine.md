@@ -50,6 +50,8 @@ model.addAttribute("empleos", empleos);
 <link th:href="@{/css/estilos.css}" rel="stylesheet">
 <script th:src="@{/js/file.js}"></script>
 <img th:src="@{/images/foto.png}"></script>
+<!-- Query string url example Used with @RequestParam anotation -->
+<a th:href="@{/vacante/view(id=${vacanteId})}"
 ```
 
 # Variables inside expressions

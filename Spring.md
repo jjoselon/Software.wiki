@@ -97,6 +97,20 @@ public class HomeController {
 		return "home/index";
 	}
 }
+```
 
-
+# Ways to Send POST request
+1. Without Data Binding
+```html
+<!-- HTML code -->
+```  
+```java
+/* Java code */
+```
+2. With Data Binding <3
+```html
+<!-- HTML code -->
+```  
+```java
+/* Java code */
 ```

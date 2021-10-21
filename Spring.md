@@ -101,12 +101,10 @@ public class HomeController {
 
 # Ways to Send POST request
 1. Without Data Binding
-```html
-<!-- HTML code -->
-```  
-```java
-/* Java code */
 ```
+[GET] /trabajosihay/src/main/java/com/elempleo/trabajosihay/controller/AccountController.java::formCreateNewAccount
+[POST] /trabajosihay/src/main/java/com/elempleo/trabajosihay/controller/AccountController.java::saveAccount
+```  
 2. With Data Binding <3
 ```html
 <!-- HTML code -->

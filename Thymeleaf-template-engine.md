@@ -62,4 +62,8 @@ model.addAttribute("empleos", empleos);
 <img th:src="@{images/{var1}(var1=${model.var1} + '.png')}"/>
 ```
 
+# Encode HTML code
+```html
+<p th:utext=${model.var}></p> <!-- unescaped text -->
+```
 

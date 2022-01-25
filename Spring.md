@@ -110,3 +110,22 @@ public class HomeController {
 [GET] /trabajosihay/src/main/java/com/elempleo/trabajosihay/controller/VacanteController.java::formCreateNewVacante
 [POST] /trabajosihay/src/main/java/com/elempleo/trabajosihay/controller/VacanteController.java::saveVacante
 ```
+
+# @Bean annotation [See](https://www.udemy.com/course/spring-framework-desarrollo-web-spring-mvc/learn/lecture/17514336#content)
+> Esta anotación básicamente sirve para que en tiempo de ejecución (runtime) se cree nuestro Spring Bean y lo deje dentro del contenedor de beans listo para usarse. Esta descripción la obtuve a nivel de método... nose si aplique también a nivel de clase.
+```java
+// ...
+@Bean
+public PasswordEncoder passwordEncoder() {
+   return new BCryptPasswordEncoder();
+}
+// ...
+```
+**Dentro del controlador**
+```java
+// ...
+@Autowired
+private PasswordEncoder passwordEncoder;
+// ...
+```
+> _passwordEncoder_ es del tipo `PasswordEncoder` que es la interfaz de la cual fue declarado nuestro bean. La anotación `@Autowired` para que en tiempo de ejecución en la variable _passwordEncoder_ se inyecte una instancia de una clase que implemente la interfaz `PasswordEncoder` en este caso la instancia que se va a poner es del tipo `BCryptPasswordEncoder`. Una vez inyectado nuestro componente podemos usarlo en nuestro controlador como lo hariamos normalmente.

@@ -1,0 +1,30 @@
+# Listar imagenes
+`> docker image ls`
+**Output**
+```
+REPOSITORY                TAG       IMAGE ID       CREATED         SIZE
+hello-world               latest    feb5d9fea6a5   9 months ago    13.3kB
+sotobotero/udemy-devops   0.0.1     37af101e3eb7   16 months ago   189MB
+```
+* REPOSITORY: Indica el nombre de la imagen
+* TAG: Versión de la imagen
+* IMAGE ID: Identificador de la imagen
+* CREATED: Cuando fue creada la imagen
+* SIZE: Su tamaño en memoria
+
+***
+# Listar los contenedores 
+_Que son los procesos ya en ejecución, es decir lo que hemos creado a partir de estas imagenes_
+`> docker ps -a`
+**Output**
+```
+CONTAINER ID   IMAGE                           COMMAND             CREATED          STATUS                        PORTS     NAMES
+4078497bce31   sotobotero/udemy-devops:0.0.1   "sh /appshell.sh"   29 minutes ago   Exited (130) 18 minutes ago             facturacionapp
+0fe13c2211e5   hello-world                     "/hello"            5 hours ago      Exited (0) 5 hours ago                  priceless_brown
+```
+* CONTAINER ID: Identificador único del contenedor
+* IMAGE: Nombre de la imagen a partir de la cual se "creo/ejecuto" el contenedor
+* CREATED: Fecha de creación del contenedor
+* STATUS: Estado del contenedor
+* PORTS: 
+* NAMES: Nombre(s) dado(s) al contenedor.

@@ -1,3 +1,6 @@
+# Ejecutar/Correr una imagen dentro de un contenedor
+`docker run [image_name[:tag_name]]`
+
 # Listar imagenes
 `> docker image ls`
 **Output**

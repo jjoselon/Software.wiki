@@ -1,5 +1,14 @@
+# Construir una imagen a partir de `Dockerfile`
+`docker build --tag [image_name[:tag_name]] .`
+
+* Ejemplo sin tag: `docker build --tag python-docker`
+* Ejemplo con tag: `docker build --tag python-docker:version1`
+ 
 # Ejecutar/Correr una imagen dentro de un contenedor
 `docker run [image_name[:tag_name]]`
+
+* Ejemplo sin tag: `docker run python-docker`
+* Ejemplo con tag: `docker run python-docker:version1`
 
 # Listar imagenes
 `> docker image ls`

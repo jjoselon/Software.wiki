@@ -46,7 +46,8 @@ CONTAINER ID   IMAGE                           COMMAND             CREATED      
 ```
 * CONTAINER ID: Identificador único del contenedor
 * IMAGE: Nombre de la imagen a partir de la cual se "creo/ejecuto" el contenedor. La imagen corriendo dentro del contenedor.
+* COMMAND: Comando que fue usado para iniciar el contenedor
 * CREATED: Fecha de creación del contenedor
 * STATUS: Estado del contenedor
-* PORTS: 
+* PORTS: Puertos expuestos
 * NAMES: Nombre(s) dado(s) al contenedor.

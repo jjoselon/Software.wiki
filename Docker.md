@@ -7,13 +7,14 @@
 # Ejecutar/Correr una imagen dentro de un contenedor
 `docker run [image_name[:tag_name]]`
 
+* Ejemplo sin tag: `docker run python-docker`
+* Ejemplo con tag: `docker run python-docker:version1`
+
 # Ejecutar/Correr una imagen dentro de un contenedor en un puerto
 `docker run --publish [host port]:[container port] [image_name[:tag_name]]`
 
 * Ejemplo: `docker run --publish 8000:5000 python-docker`
 
-* Ejemplo sin tag: `docker run python-docker`
-* Ejemplo con tag: `docker run python-docker:version1`
 
 # Listar imagenes
 `> docker image ls`

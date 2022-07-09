@@ -1,26 +1,33 @@
-# Construir una imagen a partir de `Dockerfile`
+![Docker](https://d1.awsstatic.com/acs/characters/Logos/Docker-Logo_Horizontel_279x131.b8a5c41e56b77706656d61080f6a0217a3ba356d.png)
+
+### Construir una imagen a partir de `Dockerfile`
 `docker build --tag [image_name[:tag_name]] .`
 
 * Ejemplo sin tag: `docker build --tag python-docker`
 * Ejemplo con tag: `docker build --tag python-docker:version1`
  
-# Ejecutar/Correr una imagen dentro de un contenedor
+### Ejecutar/Correr una imagen dentro de un contenedor
 `docker run [image_name[:tag_name]]`
 
 * Ejemplo sin tag: `docker run python-docker`
 * Ejemplo con tag: `docker run python-docker:version1`
 
-# Ejecutar/Correr una imagen dentro de un contenedor en un puerto
+### Ejecutar/Correr una imagen dentro de un contenedor en un puerto
 `docker run --publish [host port]:[container port] [image_name[:tag_name]]`
 
 * Ejemplo: `docker run --publish 8000:5000 python-docker`
 
-# Ejecutar/Correr una imagen dentro de un contenedor en "detached mode"
+### Ejecutar/Correr una imagen dentro de un contenedor en "detached mode"
 > "detached mode" se le conoce también como "In the background"
 
 `docker run --detach [image_name[:tag_name]]`
 
-# Listar imagenes
+### Ejecutar/Correr una imagen dentro de un contenedor dandole un nombre al contenedor
+`docker run --name [container_name_here] [image_name[:tag_name]]`
+
+* Ejemplo: `docker run --name rest-server python-docker`
+
+### Listar imagenes
 `> docker image ls`
 **Output**
 ```
@@ -35,8 +42,8 @@ sotobotero/udemy-devops   0.0.1     37af101e3eb7   16 months ago   189MB
 * SIZE: Su tamaño en memoria
 
 ***
-# Listar los contenedores 
-_Que son los procesos ya en ejecución, es decir lo que hemos creado a partir de estas imagenes_
+### Listar los contenedores 
+> _Que son los procesos ya en ejecución, es decir lo que hemos creado a partir de estas imagenes_
 `> docker ps --all` ( La opción --all nos devuelve incluso los contenedor detenidos, si queremos todos sin importar su estado entonces no usamos esta opción)
 **Output**
 ```

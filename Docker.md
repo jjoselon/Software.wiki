@@ -45,7 +45,7 @@ CONTAINER ID   IMAGE                           COMMAND             CREATED      
 0fe13c2211e5   hello-world                     "/hello"            5 hours ago      Exited (0) 5 hours ago                  priceless_brown
 ```
 * CONTAINER ID: Identificador único del contenedor
-* IMAGE: Nombre de la imagen a partir de la cual se "creo/ejecuto" el contenedor
+* IMAGE: Nombre de la imagen a partir de la cual se "creo/ejecuto" el contenedor. La imagen corriendo dentro del contenedor.
 * CREATED: Fecha de creación del contenedor
 * STATUS: Estado del contenedor
 * PORTS: 

@@ -15,6 +15,10 @@
 
 * Ejemplo: `docker run --publish 8000:5000 python-docker`
 
+# Ejecutar/Correr una imagen dentro de un contenedor en "detached mode"
+> "detached mode" se le conoce también como "In the background"
+
+`docker run --detach [image_name[:tag_name]]`
 
 # Listar imagenes
 `> docker image ls`
@@ -33,7 +37,7 @@ sotobotero/udemy-devops   0.0.1     37af101e3eb7   16 months ago   189MB
 ***
 # Listar los contenedores 
 _Que son los procesos ya en ejecución, es decir lo que hemos creado a partir de estas imagenes_
-`> docker ps -a`
+`> docker ps -a` ( La opción -a no devuelve incluso los contenedor detenidos, si solo queremos los activos entonces no usamos -a)
 **Output**
 ```
 CONTAINER ID   IMAGE                           COMMAND             CREATED          STATUS                        PORTS     NAMES

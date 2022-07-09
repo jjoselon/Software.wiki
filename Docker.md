@@ -37,7 +37,7 @@ sotobotero/udemy-devops   0.0.1     37af101e3eb7   16 months ago   189MB
 ***
 # Listar los contenedores 
 _Que son los procesos ya en ejecución, es decir lo que hemos creado a partir de estas imagenes_
-`> docker ps -a` ( La opción -a nos devuelve incluso los contenedor detenidos, si solo queremos los activos entonces no usamos -a)
+`> docker ps --all` ( La opción --all nos devuelve incluso los contenedor detenidos, si queremos todos sin importar su estado entonces no usamos esta opción)
 **Output**
 ```
 CONTAINER ID   IMAGE                           COMMAND             CREATED          STATUS                        PORTS     NAMES

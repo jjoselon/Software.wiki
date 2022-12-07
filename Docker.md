@@ -1,10 +1,10 @@
 ![Docker](https://d1.awsstatic.com/acs/characters/Logos/Docker-Logo_Horizontel_279x131.b8a5c41e56b77706656d61080f6a0217a3ba356d.png)
 
 ### Construir una imagen a partir de `Dockerfile`
-`docker build --tag [image_name[:tag_name]] .`
-
-* Ejemplo sin tag: `docker build --tag python-docker`
-* Ejemplo con tag: `docker build --tag python-docker:version1`
+`docker build --tag [custom_image_name[:tag_name]] .`
+> `custom_image_name` hace referencia al nombre que queremos darle a la imagen que queremos construir (no olvidar el punto final)
+* Ejemplo sin tag: `docker build --tag python-docker .`
+* Ejemplo con tag: `docker build --tag python-docker:version1 .`
  
 ### Ejecutar/Correr una imagen dentro de un contenedor
 `docker run [image_name[:tag_name]]`

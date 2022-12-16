@@ -27,6 +27,9 @@
 
 * Ejemplo: `docker run --name rest-server python-docker`
 
+### Eliminar un contenedor
+`docker rm [Container Id]`
+
 ### Listar imagenes
 `> docker image ls`
 **Output**

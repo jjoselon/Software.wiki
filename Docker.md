@@ -30,6 +30,9 @@
 ### Eliminar un contenedor
 `docker rm [Container Id]`
 
+### Ejecutar un comando dentro de un contenedor
+`docker exec -it [container_name_or_id_here] /bin/bash`
+
 ### Listar imagenes
 `> docker image ls`
 **Output**

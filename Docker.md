@@ -33,6 +33,9 @@
 ### Ejecutar un comando dentro de un contenedor
 `docker exec -it [container_name_or_id_here] /bin/bash`
 
+### Ejecutar un comando dentro de un contenedor como usuario root
+`docker exec -it --user=root [container_name_or_id_here] /bin/bash`
+
 ### Listar imagenes
 `> docker image ls`
 **Output**

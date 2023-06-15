@@ -131,6 +131,10 @@ private PasswordEncoder passwordEncoder;
 > _passwordEncoder_ es del tipo `PasswordEncoder` que es la interfaz de la cual fue declarado nuestro bean. La anotación `@Autowired` para que en tiempo de ejecución en la variable _passwordEncoder_ se inyecte una instancia de una clase que implemente la interfaz `PasswordEncoder` en este caso la instancia que se va a poner es del tipo `BCryptPasswordEncoder`. Una vez inyectado nuestro componente podemos usarlo en nuestro controlador como lo hariamos normalmente.
 
 # recibiendo y respondiendo JSON
-## Recibiendo: https://stackoverflow.com/questions/29313687/trying-to-use-spring-boot-rest-to-read-json-string-from-post
+
+## Recibiendo:
+
+https://stackoverflow.com/questions/29313687/trying-to-use-spring-boot-rest-to-read-json-string-from-post
 ## Respondiendo:
+
 https://stackoverflow.com/questions/44839753/returning-json-object-as-response-in-spring-boot

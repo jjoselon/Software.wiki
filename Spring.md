@@ -138,3 +138,5 @@ https://stackoverflow.com/questions/29313687/trying-to-use-spring-boot-rest-to-r
 ## Respondiendo:
 
 https://stackoverflow.com/questions/44839753/returning-json-object-as-response-in-spring-boot
+
+https://www.baeldung.com/jackson-mapping-dynamic-object

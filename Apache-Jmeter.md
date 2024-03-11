@@ -163,3 +163,19 @@ Dentro del elemento HTTP Request debe agregarse el elemento `HTTP Header Manager
 
 
 ![image](https://github.com/jjoselon/Software/assets/20113547/63f743ef-4b8b-4aea-b125-648b98b6dd7f)
+
+## Certificados SSL cliente
+
+[Generamos un archivo .p12](https://stackoverflow.com/questions/68832952/need-a-little-help-to-generate-p12-cert/77916362#77916362) y cargamos a Jmeter desde la opción **SSL manager**
+![image](https://github.com/jjoselon/Software/assets/20113547/5adeb49e-664e-4f6c-8945-7f8ae9e2fe31)
+
+
+## Enlaces de interes
+
+* https://dzone.com/articles/jmeter-ramp-up-the-ultimate-guide
+* https://misovirtual.virtual.uniandes.edu.co/codelabs/tutorial-pruebas-estres/index.html?index=..%2F..software-en-la-nube#6
+* https://nksistemas.com/como-generar-un-archivo-p12-con-openssl/
+* https://www.blazemeter.com/blog/quick-guide-jmeter-preprocessors
+* https://www.blazemeter.com/blog/what-is-throughput-in-jmeter
+* https://www.blazemeter.com/blog/jmeter-plugins-manager
+* https://jmeter-plugins.org/wiki/GraphsGeneratorListener/

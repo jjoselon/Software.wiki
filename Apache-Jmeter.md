@@ -4,10 +4,19 @@
 
 ![image](https://github.com/jjoselon/Software/assets/20113547/954347cc-ed7f-4751-8663-04aeeb11975a)
 ### User defined variables
+
+> Este elemento debe configurarse con las variables que se comparten o estarán disponibles para todos los threads del test plan
+
 ![image](https://github.com/jjoselon/Software/assets/20113547/2452b23a-42df-4c92-b65d-48315bfd6194)
 ### Thread group #1
+
+> Este elemento es para la solicitud del token de autenticación. Una vez ejecutada la petición, si esta fue exitosa el token devuelto en el cuerpo de la respuesta sera extraido por `JSON Extractor` y almacenado como una propiedad con `BeanShell PostProcessor` 
+
 ![image](https://github.com/jjoselon/Software/assets/20113547/7d95ca7f-7f1e-4f7c-ab65-4b6108c36d5d)
 ### Thread group #2
+
+> Este elemento es para la solicitud del API. Con el elemento `HTTP Header Manager` configura el encabezado de autorización con el token previamente obtenido en el thread #1 
+
 ![image](https://github.com/jjoselon/Software/assets/20113547/5d7e738b-44fd-48d6-9ee6-daef5986ef3d)
 ### View Results Tree (Listener #1)
 ![image](https://github.com/jjoselon/Software/assets/20113547/887819fb-6ffe-4cbb-ab2a-099d63e922aa)
@@ -20,7 +29,6 @@
 ## Configuración de los elementos
 
 ### User defined variables
-> Este elemento debe configurarse con las variables que se comparten o estarán disponibles para todos los threads del test plan
 
 | Var name      | Value                  |
 | ------------- | ---------------------- |

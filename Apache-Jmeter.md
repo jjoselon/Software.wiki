@@ -169,6 +169,7 @@ Dentro del elemento HTTP Request debe agregarse el elemento `HTTP Header Manager
 [Generamos un archivo .p12](https://stackoverflow.com/questions/68832952/need-a-little-help-to-generate-p12-cert/77916362#77916362) y cargamos a Jmeter desde la opción **SSL manager**
 ![image](https://github.com/jjoselon/Software/assets/20113547/5adeb49e-664e-4f6c-8945-7f8ae9e2fe31)
 
+## Ejecutar test plan
 
 ## Enlaces de interes
 

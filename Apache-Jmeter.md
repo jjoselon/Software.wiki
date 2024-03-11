@@ -1,11 +1,17 @@
 # Configurar script de Jmeter básico
 
+Este documento explica paso a paso la forma mas básica de como crear y configurar un script de Jmeter para un api expuesta en Apigee. Los elementos que se configuran aqui son nativos de Jmeter y pueden ser modificables según la necesidad del requerimiento. Esto significa. Agregar/quitar/modificar elementos, usar plugins de terceros, etc
+
+Es necesario seguir al pie de la letra paso por paso y _no usar elementos diferentes_ (plugins de terceros) a los que se usan dentro de este documento debido a que perderia su validez
+
 ## Elementos dentro de nuestro Test plan
+
+> Para empezar es necesario tener un Test Plan vacío
 
 ![image](https://github.com/jjoselon/Software/assets/20113547/954347cc-ed7f-4751-8663-04aeeb11975a)
 ### User defined variables
 
-> Este elemento debe configurarse con las variables que se comparten o estarán disponibles para todos los threads del test plan
+> Este elemento debe configurarse con las variables que se compartiran estando disponibles para todos los threads del test plan
 
 ![image](https://github.com/jjoselon/Software/assets/20113547/2452b23a-42df-4c92-b65d-48315bfd6194)
 ### Thread group #1
@@ -30,6 +36,8 @@
 
 ### User defined variables
 
+> Agregar la siguiente lista de variables las cuales pueden ser compartidas y usadas en cualquier thread del test plan. Se pueden agregar mas si es necesario.
+
 | Var name      | Value                  |
 | ------------- | ---------------------- |
 | hostdev       | apisdes.davivienda.loc |
@@ -39,15 +47,20 @@
 | scope         | SCOPE                  |
 
 ### Thread group #1 (Para obtener el token de autenticación)
-> Este elemento debe configurarse con las propiedades del thread
+> Este elemento debe configurarse con las propiedades del thread, 
 
 ![image](https://github.com/jjoselon/Software/assets/20113547/acadd19e-e96f-4d1b-b920-a50568cc134a)
 
-Dentro de este thread debe agregarse un elemento `HTTP Request` para la solicitud del token
+> Dentro de este thread debe agregarse un elemento `HTTP Request` para la solicitud del token
+
 ![image](https://github.com/jjoselon/Software/assets/20113547/4b25b5b5-2352-479b-a7f2-13265ff3cbed)
-Dicho elemento una vez agregado se configura de la siguiente manera
+
+> Dicho elemento una vez agregado se configura de la siguiente manera
+
 ![image](https://github.com/jjoselon/Software/assets/20113547/45c8678f-a7dd-4bd4-bfe2-1ced3cf3bd2c)
-Dentro del elemento HTTP Request debe agregarse los elementos `HTTP Header Manager`, `JSON Extractor`, `BeanShell PostProcessor`
+
+> Dentro del elemento HTTP Request debe agregarse los elementos `HTTP Header Manager`, `JSON Extractor`, `BeanShell PostProcessor`
+
 ![image](https://github.com/jjoselon/Software/assets/20113547/a155e820-d060-4ae6-94ef-d5b41709ce60)
 ![image](https://github.com/jjoselon/Software/assets/20113547/98313cfa-f625-4c66-9138-9c8b50ee1b2f)
 ![image](https://github.com/jjoselon/Software/assets/20113547/62fb0c90-9b16-42f9-8ef8-b3b7d7ce5b66)
@@ -60,14 +73,18 @@ Dentro del elemento HTTP Request debe agregarse los elementos `HTTP Header Manag
 
 ![image](https://github.com/jjoselon/Software/assets/20113547/e01422ac-0076-4002-aae9-3f48f1701f81)
 
-Dentro de este thread debe agregarse un elemento `HTTP Request` para la solicitud del API
+> Dentro de este thread debe agregarse un elemento `HTTP Request` para la solicitud del API
+
 ![image](https://github.com/jjoselon/Software/assets/20113547/933062f9-b93e-4cf4-a1da-ae0d93fa933e)
-Dentro del elemento HTTP Request debe agregarse el elemento `HTTP Header Manager`
+
+>Dentro del elemento HTTP Request debe agregarse el elemento `HTTP Header Manager`
+
 ![image](https://github.com/jjoselon/Software/assets/20113547/e78709d4-71aa-43fe-917e-581c960f0fd9)
 
 
 ### Resumen de herarquia de elementos
-Es necesario marcar la opción de "Run Thread Groups consecutively"
+> Es necesario marcar la opción de "Run Thread Groups consecutively"
+
 ![image](https://github.com/jjoselon/Software/assets/20113547/63f743ef-4b8b-4aea-b125-648b98b6dd7f)
 
 

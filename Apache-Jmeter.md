@@ -47,7 +47,7 @@ Dentro del elemento HTTP Request debe agregarse los elementos `HTTP Header Manag
 ![image](https://github.com/jjoselon/Software/assets/20113547/5afd5562-ebe7-4caa-a310-1f43b0748e52)
 ![image](https://github.com/jjoselon/Software/assets/20113547/5dda31d4-9058-423b-8a89-a5b27e26dfa6)
 
-### Thread group #1 (Para obtener el token de autenticación)
+### Thread group #2 (Para llamar al API una vez el token sea obtenido)
 > Este elemento debe configurarse con las propiedades del thread
 
 ![image](https://github.com/jjoselon/Software/assets/20113547/e01422ac-0076-4002-aae9-3f48f1701f81)
@@ -59,7 +59,9 @@ Dentro del elemento HTTP Request debe agregarse el elemento `HTTP Header Manager
 
 
 ### Resumen de herarquia de elementos
+Es necesario marcar la opción de "Run Thread Groups consecutively"
 ![image](https://github.com/jjoselon/Software/assets/20113547/63f743ef-4b8b-4aea-b125-648b98b6dd7f)
+
 
 
 

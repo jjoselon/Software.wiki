@@ -18,13 +18,11 @@
 * [https://stackoverflow.com/questions/22983521/how-to-connect-to-aws-ec2-instance-using-filezilla](https://stackoverflow.com/questions/22983521/how-to-connect-to-aws-ec2-instance-using-filezilla)
 * [Install nodeJS EC2 instance with Amazon Linux 2](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/setting-up-node-on-ec2-instance.html)
 * [Install Git on Amazon Linux 2](https://linux.how2shout.com/how-to-install-git-on-aws-ec2-amazon-linux-2/#3_Install_git_in_Amazon_EC2_instance)
+* [Install Yarn on Amazon Linux 2](https://tecadmin.net/install-yarn-amazon-linux/)
 
 # API Gateway
 * [How to enable CORS in API Gateway](https://docs.aws.amazon.com/apigateway/latest/developerguide/how-to-cors.html?icmpid=apigateway_console_help#apigateway-enable-cors-proxy)
 * [CORS errors in React](https://www.scaler.com/topics/react/cors-error-in-react/)
-
-# Lambda
-
 
 # DynamoDB
 * [https://stackoverflow.com/questions/36506546/dynamodb-key-element-does-not-match-the-schema](https://stackoverflow.com/questions/36506546/dynamodb-key-element-does-not-match-the-schema)

@@ -1,7 +1,7 @@
 # Configurar script de Jmeter básico
 
 
-> Este documento explica paso a paso la forma más básica de como crear y configurar un script de Jmeter para un API expuesta en Apigee. Los elementos que se configuran aquí son nativos de Jmeter y pueden ser modificables según la necesidad del requerimiento. Esto significa. Agregar/quitar/modificar elementos, usar plug-ins de terceros, etc.
+> Este documento explica paso a paso la forma más básica de como crear y configurar un script de Jmeter para una API expuesta en Apigee. Los elementos que se configuran aquí son nativos de Jmeter y pueden ser modificables según la necesidad del requerimiento. Esto significa. Agregar/quitar/modificar elementos, usar plug-ins de terceros, etc.
 Es necesario seguir al pie de la letra paso por paso y _no usar elementos diferentes_ (plug-ins de terceros) a los que se usan dentro de este documento
 
 
@@ -20,7 +20,7 @@ Es necesario seguir al pie de la letra paso por paso y _no usar elementos difere
 
 
 
- Este elemento debe configurarse con las variables que se compartirán estando disponibles para todos los threads del test plan
+ Este elemento debe configurarse con las variables que se compartirán estando disponibles para todos los Threads del test plan
 
 
 
@@ -40,7 +40,7 @@ Es necesario seguir al pie de la letra paso por paso y _no usar elementos difere
 
 
 
- Este elemento es para la solicitud del API. Con el elemento `HTTP Header Manager` configura el encabezado de autorización con el token previamente obtenido en el thread #1 
+ Este elemento es para la solicitud del API. Con el elemento `HTTP Header Manager` configura el encabezado de autorización con el token previamente obtenido en el Thread #1 
 
 
 
@@ -70,8 +70,7 @@ Es necesario seguir al pie de la letra paso por paso y _no usar elementos difere
 
 
 
- Agregar la siguiente lista de variables las cuales pueden ser compartidas y usadas en cualquier thread del test plan. Se pueden agregar más si es necesario.
-
+ Agregar la siguiente lista de variables las cuales pueden ser compartidas y usadas en cualquier Thread del test plan. Se pueden agregar más si es necesario.
 
 
 | Var name      | Value                  |
@@ -86,7 +85,7 @@ Es necesario seguir al pie de la letra paso por paso y _no usar elementos difere
 
 ### Thread group #1 (Para obtener el token de autenticación)
 
- Este elemento debe configurarse con las propiedades del thread, 
+ Este elemento debe configurarse con las propiedades del Thread, 
 
 
 
@@ -94,7 +93,7 @@ Es necesario seguir al pie de la letra paso por paso y _no usar elementos difere
 
 
 
- Dentro de este thread debe agregarse un elemento `HTTP Request` para la solicitud del token
+ Dentro de este Thread debe agregarse un elemento `HTTP Request` para la solicitud del token
 
 
 
@@ -130,7 +129,7 @@ Es necesario seguir al pie de la letra paso por paso y _no usar elementos difere
 
 ### Thread group #2 (Para llamar la API una vez el token sea obtenido)
 
- Este elemento debe configurarse con las propiedades del thread
+Este elemento debe configurarse con las propiedades del Thread. Más información de como configurar un Thread Group: https://dzone.com/articles/jmeter-ramp-up-the-ultimate-guide
 
 
 
@@ -138,7 +137,7 @@ Es necesario seguir al pie de la letra paso por paso y _no usar elementos difere
 
 
 
- Dentro de este thread debe agregarse un elemento `HTTP Request` para la solicitud del API
+ Dentro de este Thread debe agregarse un elemento `HTTP Request` para la solicitud del API
 
 
 
@@ -158,7 +157,7 @@ Dentro del elemento HTTP Request debe agregarse el elemento `HTTP Header Manager
 
 ### Resumen de jerarquía de elementos
 
- Es necesario marcar la opción de "Run Thread Groups consecutively"
+ Es necesario marcar la opción de “Run Thread Groups consecutively”. **Nota**: Puede cambiar el nombre de los elementos para entender su uso
 
 
 
@@ -166,12 +165,17 @@ Dentro del elemento HTTP Request debe agregarse el elemento `HTTP Header Manager
 
 ## Certificados SSL cliente
 
-[Generamos un archivo .p12](https://stackoverflow.com/questions/68832952/need-a-little-help-to-generate-p12-cert/77916362#77916362) y cargamos a Jmeter desde la opción **SSL manager**
+Antes de ejecutar el test plan debe tener el archivo `.p12`. Las instrucciones para generarlo [Generar un archivo .p12](https://stackoverflow.com/questions/68832952/need-a-little-help-to-generate-p12-cert/77916362#77916362) y luego de eso cargarlo en la UI de Jmeter desde la opción **SSL manager**
+
 ![image](https://github.com/jjoselon/Software/assets/20113547/5adeb49e-664e-4f6c-8945-7f8ae9e2fe31)
 
 ## Ejecutar test plan
 
-## Enlaces de interes
+Para ejecutar el test plan, pulsa el botón **Start**. Una vez ejecutado podremos ver los resultados en los listeners `View Results Tree` y `View Results Table` de cada uno de los “Samplers” (Peticiones) que Jmeter envío. Exitosos o fallidos, así como sus propiedades (Encabezados, Cookies, etc)
+
+![image](https://github.com/jjoselon/Software/assets/20113547/812b1bc0-d408-4b2d-ae6b-7496c18749b9)
+
+## Enlaces de interés
 
 * https://dzone.com/articles/jmeter-ramp-up-the-ultimate-guide
 * https://misovirtual.virtual.uniandes.edu.co/codelabs/tutorial-pruebas-estres/index.html?index=..%2F..software-en-la-nube#6

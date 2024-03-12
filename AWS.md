@@ -5,6 +5,7 @@
 * [Getting started with a secure static website - CloudFront, S3 & Lambda@Edge](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/getting-started-secure-static-website-cloudformation-template.html)
 
 # S3
+* [How to do CRUD operations in ReactJS](https://medium.com/@kaklotarrahul79/how-to-do-crud-operations-in-reactjs-52a9347954f3)
 * [How to host your React application in AWS S3](https://aws.plainenglish.io/how-to-host-your-react-application-in-aws-s3-c0940cd4377b)
 
 # EC2

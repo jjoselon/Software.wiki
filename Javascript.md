@@ -2,7 +2,10 @@
 https://javascript.info/
 
 # Tools
-https://transform.tools/markdown-to-html
+* [Transform tools](https://transform.tools/markdown-to-html)
+* [JSON Validator](https://jsonlint.com/)
+* [Data generator](https://generatedata.com/generator)
+
 
 # Certification
 https://www.javascriptinstitute.org/syllabus/
